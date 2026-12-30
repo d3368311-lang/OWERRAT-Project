@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OWERRAT STUDIO — портфолио и услуги</title>
+<style>
+:root{color-scheme:dark;--bg:#07111d;--panel:#101e2c;--mint:#a9d9cf;--silver:#d9e4e8;--muted:#91a5b3}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 75% 15%,#1b3548 0,transparent 32%),linear-gradient(145deg,#07111d,#0b1725 65%,#142535);color:var(--silver);font:16px/1.6 system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:28px 22px 80px}nav{display:flex;justify-content:space-between;align-items:center;padding:10px 0 35px}.logo{letter-spacing:.22em;font-size:13px;color:var(--mint);font-weight:700}.navlinks a{color:var(--muted);text-decoration:none;margin-left:20px}
+.hero{min-height:65vh;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px}.eyebrow{color:var(--mint);letter-spacing:.2em;text-transform:uppercase;font-size:12px}h1{font-size:clamp(48px,8vw,92px);line-height:.98;letter-spacing:-.06em;margin:18px 0}p{color:var(--muted)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 19px;border-radius:999px;text-decoration:none;border:1px solid #577080;color:var(--silver)}.primary{background:var(--mint);color:#0b1822;border-color:var(--mint);font-weight:700}.planet{width:min(68vw,360px);aspect-ratio:1;border-radius:50%;margin:auto;background:radial-gradient(circle at 33% 28%,#d6e9e6 0,#88b5b5 13%,#345c70 35%,#142c43 64%,#07111d 78%);box-shadow:inset -35px -25px 55px #020912,0 0 70px #7eb9c455;position:relative}.planet:after{content:"";position:absolute;width:145%;height:28%;border:10px solid #b9d5d4aa;border-left-color:#6f9a9c;border-bottom-color:#6f9a9c;border-radius:50%;left:-22%;top:39%;transform:rotate(-18deg);box-shadow:0 0 22px #9ac7c655}
+section{padding:60px 0}h2{font-size:clamp(30px,5vw,48px);margin:0 0 24px;letter-spacing:-.04em}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#102131bb;border:1px solid #294354;border-radius:22px;padding:24px;min-height:170px}.card h3{margin-top:0;color:var(--silver)}.tag{font-size:12px;color:var(--mint);letter-spacing:.12em;text-transform:uppercase}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.filter{background:transparent;color:var(--silver);border:1px solid #405869;border-radius:99px;padding:8px 14px;cursor:pointer}.filter.active{background:var(--mint);color:#07111d}.work[hidden]{display:none}.footer{border-top:1px solid #294354;padding-top:24px;color:var(--muted)}
+@media(max-width:720px){.hero{grid-template-columns:1fr;text-align:center;padding:40px 0}.actions{justify-content:center}.planet{width:230px}.grid{grid-template-columns:1fr}.navlinks a{margin-left:10px;font-size:13px}}
+</style>
+</head>
+<body><main>
+<nav><div class="logo">OWERRAT STUDIO</div><div class="navlinks"><a href="#works">Работы</a><a href="#services">Услуги</a><a href="#contact">Контакты</a></div></nav>
+<div class="hero"><div><div class="eyebrow">Digital studio · Creative development</div><h1>Идеи,<br>которые<br><span style="color:var(--mint)">оживают.</span></h1><p>Создаю современные сайты и цифровые проекты с характером.</p><div class="actions"><a class="btn primary" href="#works">Смотреть работы</a><a class="btn" href="https://t.me/owerrat_one" target="_blank" rel="noopener">Мой Telegram</a></div></div><div class="planet" aria-label="Декоративная планета"></div></div>
+<section id="works"><div class="eyebrow">Selected projects</div><h2>Мои работы</h2><div class="filters"><button class="filter active" data-filter="all">Все</button><button class="filter" data-filter="sites">Сайты</button><button class="filter" data-filter="bots">Боты</button><button class="filter" data-filter="apps">Приложения</button><button class="filter" data-filter="games">Игры</button></div><div class="grid">
+<article class="card work" data-type="sites"><div class="tag">Website</div><h3>Космический сайт</h3><p>Интерактивный концепт с атмосферным дизайном.</p></article>
+<article class="card work" data-type="bots"><div class="tag">Telegram bot</div><h3>Telegram-бот</h3><p>Место для описания твоего бота и его возможностей.</p></article>
+<article class="card work" data-type="games"><div class="tag">Game concept</div><h3>Игровой проект</h3><p>Игровая идея, механики и визуальная концепция.</p></article>
+</div></section>
+<section id="services"><div class="eyebrow">What I do</div><h2>Чем могу помочь</h2><div class="grid"><article class="card"><div class="tag">01 / Website</div><h3>Создание сайта · $10</h3><p>Современный сайт с адаптацией под телефон и красивым дизайном.</p></article><article class="card"><div class="tag">02 / Training</div><h3>Обучение · $5</h3><p>Обучение созданию цифровых проектов и работе над собственными идеями.</p></article></div></section>
+<section id="contact"><div class="eyebrow">Let's create</div><h2>Есть идея?</h2><p>Напиши мне — обсудим твой проект.</p><div class="actions"><a class="btn primary" href="https://t.me/owerrat_one" target="_blank" rel="noopener">Связаться · @owerrat_one</a><a class="btn" href="#works">Мои проекты</a></div></section>
+<div class="footer">© OWERRAT STUDIO · Digital ideas, made real.</div></main>
+<script>
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.work').forEach(card=>card.hidden=btn.dataset.filter!=='all'&&card.dataset.type!==btn.dataset.filter)}));
+</script></body></html>
